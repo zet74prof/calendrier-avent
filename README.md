@@ -10,5 +10,5 @@ Ouvrez ensuite http://app-name:808X dans votre navigateur.
 
 ## Binôme
 
-- Élève 1 : _à compléter_
-- Élève 2 : _à compléter_
+- Élève 1 : William
+- Élève 2 : Okan
